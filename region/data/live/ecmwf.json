@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updated_at": "2026-11-28T20:57:12+00:00",
+ "updated_at": "2026-11-29T00:18:18+00:00",
  "model": "ecmwf_ifs025",
  "source": "ECMWF IFS ผ่าน Open-Meteo (CC BY 4.0)",
  "point": {
@@ -11,8 +11,8 @@
   "cell_lat": 15.25,
   "cell_lon": 102.25
  },
- "next24_mm": 0.6,
- "next72_mm": 0.6,
+ "next24_mm": 0.0,
+ "next72_mm": 0.0,
  "days": [
   [
    "2026-11-29",
