@@ -1,16 +1,16 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-11-29T07:18:18+00:00",
+ "updated_at": "2026-11-29T08:18:17+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
    "code": "ONE022",
    "name": "คลองสามบาท บ้านกุดพิมาน",
-   "level_m": 201.63,
+   "level_m": 201.62,
    "bank_m": 201.97,
-   "storage_pct": 85.99,
-   "measured_at": "2026-11-29 14:00"
+   "storage_pct": 85.57,
+   "measured_at": "2026-11-29 15:00"
   },
   {
    "code": "M.164",
@@ -58,7 +58,7 @@
    "level_m": 163.73,
    "bank_m": 167.83,
    "storage_pct": 41.09,
-   "measured_at": "2026-11-29 14:00"
+   "measured_at": "2026-11-29 15:00"
   },
   {
    "code": "M.2A",
