@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-11-30T03:15:16+00:00",
+ "updated_at": "2026-11-30T04:16:24+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "level_m": 201.62,
    "bank_m": 201.97,
    "storage_pct": 85.57,
-   "measured_at": "2026-11-30 10:00"
+   "measured_at": "2026-11-30 11:00"
   },
   {
    "code": "M.164",
@@ -18,15 +18,15 @@
    "level_m": 176.66,
    "bank_m": 177.6,
    "storage_pct": 70.06,
-   "measured_at": "2026-11-30 09:00"
+   "measured_at": "2026-11-30 10:00"
   },
   {
    "code": "M.184",
    "name": "บ้านซึม",
-   "level_m": 153.32,
+   "level_m": 153.31,
    "bank_m": 155.3,
-   "storage_pct": 65.26,
-   "measured_at": "2026-11-30 09:00"
+   "storage_pct": 65.09,
+   "measured_at": "2026-11-30 10:00"
   },
   {
    "code": "M.195",
@@ -34,7 +34,7 @@
    "level_m": 154.61,
    "bank_m": 158.1,
    "storage_pct": 52.19,
-   "measured_at": "2026-11-30 09:00"
+   "measured_at": "2026-11-30 10:00"
   },
   {
    "code": "M.188A",
@@ -42,39 +42,39 @@
    "level_m": 160.81,
    "bank_m": 162.6,
    "storage_pct": 51.88,
-   "measured_at": "2026-11-30 09:00"
+   "measured_at": "2026-11-30 10:00"
   },
   {
    "code": "M.192",
    "name": "บ้านโนนค่า",
-   "level_m": 201.87,
+   "level_m": 201.9,
    "bank_m": 203.9,
-   "storage_pct": 48.87,
-   "measured_at": "2026-11-30 09:00"
+   "storage_pct": 49.62,
+   "measured_at": "2026-11-30 10:00"
   },
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
-   "level_m": 163.56,
+   "level_m": 163.57,
    "bank_m": 167.83,
-   "storage_pct": 38.61,
-   "measured_at": "2026-11-30 10:00"
+   "storage_pct": 38.72,
+   "measured_at": "2026-11-30 11:00"
   },
   {
    "code": "M.2A",
    "name": "บ้านด่านกะตา",
-   "level_m": 162.42,
+   "level_m": 162.41,
    "bank_m": 167.7,
-   "storage_pct": 36.0,
-   "measured_at": "2026-11-30 09:00"
+   "storage_pct": 35.88,
+   "measured_at": "2026-11-30 10:00"
   },
   {
    "code": "M.191",
    "name": "บ้านโคกกรวด",
-   "level_m": 193.08,
+   "level_m": 193.07,
    "bank_m": 195.3,
-   "storage_pct": 34.32,
-   "measured_at": "2026-11-30 09:00"
+   "storage_pct": 34.02,
+   "measured_at": "2026-11-30 10:00"
   }
  ]
 }
