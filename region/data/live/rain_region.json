@@ -1,7 +1,6 @@
 {
- "status": "error",
- "message": "HTTP Error 503: Service Unavailable",
- "updated_at": "2026-12-01T13:15:48+00:00",
+ "status": "ok",
+ "updated_at": "2026-12-01T15:15:48+00:00",
  "source": "Open-Meteo Forecast API",
  "tambon": [
   {
