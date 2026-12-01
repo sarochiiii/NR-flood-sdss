@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-01T18:15:46+00:00",
+ "updated_at": "2026-12-01T19:15:46+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "level_m": 201.62,
    "bank_m": 201.97,
    "storage_pct": 85.57,
-   "measured_at": "2026-12-02 01:00"
+   "measured_at": "2026-12-02 02:00"
   },
   {
    "code": "M.164",
@@ -18,7 +18,7 @@
    "level_m": 176.63,
    "bank_m": 177.6,
    "storage_pct": 69.11,
-   "measured_at": "2026-12-01 23:00"
+   "measured_at": "2026-12-02 01:00"
   },
   {
    "code": "M.184",
@@ -26,7 +26,7 @@
    "level_m": 153.28,
    "bank_m": 155.3,
    "storage_pct": 64.56,
-   "measured_at": "2026-12-01 23:00"
+   "measured_at": "2026-12-02 01:00"
   },
   {
    "code": "M.188A",
@@ -34,7 +34,7 @@
    "level_m": 160.84,
    "bank_m": 162.6,
    "storage_pct": 52.69,
-   "measured_at": "2026-12-01 23:00"
+   "measured_at": "2026-12-02 01:00"
   },
   {
    "code": "M.195",
@@ -42,31 +42,31 @@
    "level_m": 154.58,
    "bank_m": 158.1,
    "storage_pct": 51.78,
-   "measured_at": "2026-12-01 23:00"
+   "measured_at": "2026-12-02 01:00"
   },
   {
    "code": "M.192",
    "name": "บ้านโนนค่า",
-   "level_m": 201.86,
+   "level_m": 201.85,
    "bank_m": 203.9,
-   "storage_pct": 48.61,
-   "measured_at": "2026-12-01 23:00"
+   "storage_pct": 48.36,
+   "measured_at": "2026-12-02 01:00"
   },
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
-   "level_m": 163.62,
+   "level_m": 163.61,
    "bank_m": 167.83,
-   "storage_pct": 39.5,
-   "measured_at": "2026-12-02 01:00"
+   "storage_pct": 39.37,
+   "measured_at": "2026-12-02 02:00"
   },
   {
    "code": "M.2A",
    "name": "บ้านด่านกะตา",
-   "level_m": 162.49,
+   "level_m": 162.47,
    "bank_m": 167.7,
-   "storage_pct": 36.85,
-   "measured_at": "2026-12-01 23:00"
+   "storage_pct": 36.61,
+   "measured_at": "2026-12-02 01:00"
   },
   {
    "code": "M.191",
@@ -74,7 +74,7 @@
    "level_m": 193.04,
    "bank_m": 195.3,
    "storage_pct": 33.14,
-   "measured_at": "2026-12-01 23:00"
+   "measured_at": "2026-12-02 01:00"
   }
  ]
 }
