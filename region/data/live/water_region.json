@@ -1,16 +1,16 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-02T00:15:49+00:00",
+ "updated_at": "2026-12-02T01:15:52+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
    "code": "ONE022",
    "name": "คลองสามบาท บ้านกุดพิมาน",
-   "level_m": 201.62,
+   "level_m": 201.61,
    "bank_m": 201.97,
-   "storage_pct": 85.57,
-   "measured_at": "2026-12-02 07:00"
+   "storage_pct": 85.15,
+   "measured_at": "2026-12-02 08:00"
   },
   {
    "code": "M.164",
@@ -18,7 +18,7 @@
    "level_m": 176.63,
    "bank_m": 177.6,
    "storage_pct": 69.11,
-   "measured_at": "2026-12-02 06:00"
+   "measured_at": "2026-12-02 07:00"
   },
   {
    "code": "M.184",
@@ -26,15 +26,15 @@
    "level_m": 153.28,
    "bank_m": 155.3,
    "storage_pct": 64.56,
-   "measured_at": "2026-12-02 06:00"
+   "measured_at": "2026-12-02 07:00"
   },
   {
    "code": "M.188A",
    "name": "บ้านบัว",
-   "level_m": 160.85,
+   "level_m": 160.86,
    "bank_m": 162.6,
-   "storage_pct": 52.96,
-   "measured_at": "2026-12-02 06:00"
+   "storage_pct": 53.23,
+   "measured_at": "2026-12-02 07:00"
   },
   {
    "code": "M.195",
@@ -42,39 +42,39 @@
    "level_m": 154.58,
    "bank_m": 158.1,
    "storage_pct": 51.78,
-   "measured_at": "2026-12-02 06:00"
+   "measured_at": "2026-12-02 07:00"
   },
   {
    "code": "M.192",
    "name": "บ้านโนนค่า",
-   "level_m": 201.86,
+   "level_m": 201.87,
    "bank_m": 203.9,
-   "storage_pct": 48.61,
-   "measured_at": "2026-12-02 06:00"
+   "storage_pct": 48.87,
+   "measured_at": "2026-12-02 07:00"
   },
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
    "level_m": 163.59,
    "bank_m": 167.83,
-   "storage_pct": 39.08,
-   "measured_at": "2026-12-02 07:00"
+   "storage_pct": 39.03,
+   "measured_at": "2026-12-02 08:00"
   },
   {
    "code": "M.2A",
    "name": "บ้านด่านกะตา",
-   "level_m": 162.45,
+   "level_m": 162.44,
    "bank_m": 167.7,
-   "storage_pct": 36.36,
-   "measured_at": "2026-12-02 06:00"
+   "storage_pct": 36.24,
+   "measured_at": "2026-12-02 07:00"
   },
   {
    "code": "M.191",
    "name": "บ้านโคกกรวด",
-   "level_m": 193.03,
+   "level_m": 193.04,
    "bank_m": 195.3,
-   "storage_pct": 32.84,
-   "measured_at": "2026-12-02 06:00"
+   "storage_pct": 33.14,
+   "measured_at": "2026-12-02 07:00"
   }
  ]
 }
