@@ -1,7 +1,6 @@
 {
- "status": "error",
- "message": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
- "updated_at": "2026-12-03T01:15:47+00:00",
+ "status": "ok",
+ "updated_at": "2026-12-03T03:15:58+00:00",
  "source": "Open-Meteo Forecast API",
  "tambon": [
   {
