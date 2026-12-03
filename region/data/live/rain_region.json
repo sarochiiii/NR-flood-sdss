@@ -1,7 +1,6 @@
 {
- "status": "error",
- "message": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
- "updated_at": "2026-12-03T06:15:53+00:00",
+ "status": "ok",
+ "updated_at": "2026-12-03T08:15:48+00:00",
  "source": "Open-Meteo Forecast API",
  "tambon": [
   {
@@ -12,9 +11,9 @@
   },
   {
    "tcode": "300902",
-   "rain_24h_mm": 0.1,
-   "rain_7d_mm": 0.7,
-   "rain_next24h_mm": 0.1
+   "rain_24h_mm": 0.0,
+   "rain_7d_mm": 0.6,
+   "rain_next24h_mm": 0.0
   },
   {
    "tcode": "300903",
@@ -72,9 +71,9 @@
   },
   {
    "tcode": "301002",
-   "rain_24h_mm": 0.1,
-   "rain_7d_mm": 0.7,
-   "rain_next24h_mm": 0.3
+   "rain_24h_mm": 0.0,
+   "rain_7d_mm": 0.6,
+   "rain_next24h_mm": 0.0
   },
   {
    "tcode": "301003",
@@ -92,7 +91,7 @@
    "tcode": "301005",
    "rain_24h_mm": 0.1,
    "rain_7d_mm": 1.0,
-   "rain_next24h_mm": 0.1
+   "rain_next24h_mm": 0.0
   },
   {
    "tcode": "301006",
@@ -120,9 +119,9 @@
   },
   {
    "tcode": "301010",
-   "rain_24h_mm": 0.1,
-   "rain_7d_mm": 0.7,
-   "rain_next24h_mm": 0.1
+   "rain_24h_mm": 0.0,
+   "rain_7d_mm": 0.6,
+   "rain_next24h_mm": 0.0
   },
   {
    "tcode": "301011",
@@ -132,9 +131,9 @@
   },
   {
    "tcode": "301012",
-   "rain_24h_mm": 0.1,
-   "rain_7d_mm": 0.7,
-   "rain_next24h_mm": 0.3
+   "rain_24h_mm": 0.0,
+   "rain_7d_mm": 0.6,
+   "rain_next24h_mm": 0.0
   },
   {
    "tcode": "301013",
