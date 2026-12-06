@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-06T06:15:46+00:00",
+ "updated_at": "2026-12-06T07:15:37+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "level_m": 201.58,
    "bank_m": 201.97,
    "storage_pct": 83.9,
-   "measured_at": "2026-12-06 13:00"
+   "measured_at": "2026-12-06 14:00"
   },
   {
    "code": "M.164",
@@ -55,10 +55,10 @@
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
-   "level_m": 163.8,
+   "level_m": 163.79,
    "bank_m": 167.83,
-   "storage_pct": 42.02,
-   "measured_at": "2026-12-06 13:00"
+   "storage_pct": 41.98,
+   "measured_at": "2026-12-06 14:00"
   },
   {
    "code": "M.192",
