@@ -1,16 +1,16 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-08T03:16:13+00:00",
+ "updated_at": "2026-12-08T04:16:06+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
    "code": "ONE022",
    "name": "คลองสามบาท บ้านกุดพิมาน",
-   "level_m": 201.6,
+   "level_m": 201.59,
    "bank_m": 201.97,
-   "storage_pct": 84.74,
-   "measured_at": "2026-12-08 10:00"
+   "storage_pct": 84.32,
+   "measured_at": "2026-12-08 11:00"
   },
   {
    "code": "M.164",
@@ -18,7 +18,7 @@
    "level_m": 176.59,
    "bank_m": 177.6,
    "storage_pct": 67.94,
-   "measured_at": "2026-12-08 09:00"
+   "measured_at": "2026-12-08 10:00"
   },
   {
    "code": "M.184",
@@ -26,7 +26,7 @@
    "level_m": 153.22,
    "bank_m": 155.3,
    "storage_pct": 63.51,
-   "measured_at": "2026-12-08 09:00"
+   "measured_at": "2026-12-08 10:00"
   },
   {
    "code": "M.188A",
@@ -34,15 +34,15 @@
    "level_m": 160.84,
    "bank_m": 162.6,
    "storage_pct": 56.33,
-   "measured_at": "2026-12-08 09:00"
+   "measured_at": "2026-12-08 10:00"
   },
   {
    "code": "M.195",
    "name": "บ้านสัมฤทธิ์พัฒนา",
-   "level_m": 154.52,
+   "level_m": 154.51,
    "bank_m": 158.1,
-   "storage_pct": 52.33,
-   "measured_at": "2026-12-08 09:00"
+   "storage_pct": 52.2,
+   "measured_at": "2026-12-08 10:00"
   },
   {
    "code": "M.2A",
@@ -50,31 +50,31 @@
    "level_m": 162.51,
    "bank_m": 167.7,
    "storage_pct": 41.69,
-   "measured_at": "2026-12-08 09:00"
+   "measured_at": "2026-12-08 10:00"
   },
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
    "level_m": 163.66,
    "bank_m": 167.83,
-   "storage_pct": 40.08,
-   "measured_at": "2026-12-08 10:00"
+   "storage_pct": 40.06,
+   "measured_at": "2026-12-08 11:00"
   },
   {
    "code": "M.192",
    "name": "บ้านโนนค่า",
-   "level_m": 201.63,
+   "level_m": 201.64,
    "bank_m": 203.9,
-   "storage_pct": 39.14,
-   "measured_at": "2026-12-08 09:00"
+   "storage_pct": 39.41,
+   "measured_at": "2026-12-08 10:00"
   },
   {
    "code": "M.191",
    "name": "บ้านโคกกรวด",
-   "level_m": 193.11,
+   "level_m": 193.1,
    "bank_m": 195.3,
-   "storage_pct": 36.15,
-   "measured_at": "2026-12-08 09:00"
+   "storage_pct": 35.86,
+   "measured_at": "2026-12-08 10:00"
   }
  ]
 }
