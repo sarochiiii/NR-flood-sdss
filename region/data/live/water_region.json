@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-09T13:16:07+00:00",
+ "updated_at": "2026-12-09T14:16:09+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "level_m": 201.6,
    "bank_m": 201.97,
    "storage_pct": 84.74,
-   "measured_at": "2026-12-09 20:00"
+   "measured_at": "2026-12-09 21:00"
   },
   {
    "code": "M.164",
@@ -58,7 +58,7 @@
    "level_m": 163.67,
    "bank_m": 167.83,
    "storage_pct": 40.25,
-   "measured_at": "2026-12-09 20:00"
+   "measured_at": "2026-12-09 21:00"
   },
   {
    "code": "M.192",
