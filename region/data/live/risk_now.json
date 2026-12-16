@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T06:35:56+00:00",
+ "updated_at": "2026-12-16T07:15:53+00:00",
  "matrix_verified": false,
  "tambon": [
   {
@@ -94,7 +94,7 @@
   },
   {
    "tcode": "301006",
-   "t_state": 1,
+   "t_state": 0,
    "s_class": null,
    "level_rank": null
   },
