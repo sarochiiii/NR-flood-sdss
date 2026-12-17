@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-17T09:15:36+00:00",
+ "updated_at": "2026-12-17T10:15:29+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,6 +10,14 @@
    "level_m": 201.56,
    "bank_m": 201.97,
    "storage_pct": 83.07,
+   "measured_at": "2026-12-17 17:00"
+  },
+  {
+   "code": "M.164",
+   "name": "ในเมือง",
+   "level_m": 176.4,
+   "bank_m": 177.6,
+   "storage_pct": 61.9,
    "measured_at": "2026-12-17 16:00"
   },
   {
@@ -18,15 +26,7 @@
    "level_m": 153.1,
    "bank_m": 155.3,
    "storage_pct": 61.4,
-   "measured_at": "2026-12-17 15:00"
-  },
-  {
-   "code": "M.164",
-   "name": "ในเมือง",
-   "level_m": 176.37,
-   "bank_m": 177.6,
-   "storage_pct": 60.95,
-   "measured_at": "2026-12-17 15:00"
+   "measured_at": "2026-12-17 16:00"
   },
   {
    "code": "M.188A",
@@ -34,23 +34,23 @@
    "level_m": 160.81,
    "bank_m": 162.6,
    "storage_pct": 55.58,
-   "measured_at": "2026-12-17 15:00"
+   "measured_at": "2026-12-17 16:00"
   },
   {
    "code": "M.195",
    "name": "บ้านสัมฤทธิ์พัฒนา",
-   "level_m": 154.39,
+   "level_m": 154.38,
    "bank_m": 158.1,
-   "storage_pct": 50.6,
-   "measured_at": "2026-12-17 15:00"
+   "storage_pct": 50.47,
+   "measured_at": "2026-12-17 16:00"
   },
   {
    "code": "M.191",
    "name": "บ้านโคกกรวด",
-   "level_m": 193.47,
+   "level_m": 193.4,
    "bank_m": 195.3,
-   "storage_pct": 46.65,
-   "measured_at": "2026-12-17 15:00"
+   "storage_pct": 44.61,
+   "measured_at": "2026-12-17 16:00"
   },
   {
    "code": "M.2A",
@@ -58,7 +58,7 @@
    "level_m": 162.4,
    "bank_m": 167.7,
    "storage_pct": 40.45,
-   "measured_at": "2026-12-17 15:00"
+   "measured_at": "2026-12-17 16:00"
   },
   {
    "code": "MUN002",
@@ -66,15 +66,15 @@
    "level_m": 163.54,
    "bank_m": 167.83,
    "storage_pct": 38.41,
-   "measured_at": "2026-12-17 16:00"
+   "measured_at": "2026-12-17 17:00"
   },
   {
    "code": "M.192",
    "name": "บ้านโนนค่า",
-   "level_m": 201.56,
+   "level_m": 201.57,
    "bank_m": 203.9,
-   "storage_pct": 37.27,
-   "measured_at": "2026-12-17 15:00"
+   "storage_pct": 37.53,
+   "measured_at": "2026-12-17 16:00"
   }
  ]
 }
