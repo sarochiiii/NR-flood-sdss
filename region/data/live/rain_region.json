@@ -1,31 +1,31 @@
 {
  "status": "ok",
- "updated_at": "2026-12-17T22:49:49+00:00",
+ "updated_at": "2026-12-17T23:15:38+00:00",
  "source": "Open-Meteo Forecast API",
  "tambon": [
   {
    "tcode": "300901",
    "rain_24h_mm": 0.0,
    "rain_7d_mm": 6.0,
-   "rain_next24h_mm": 2.9
+   "rain_next24h_mm": 3.0
   },
   {
    "tcode": "300902",
-   "rain_24h_mm": 0.3,
+   "rain_24h_mm": 0.2,
    "rain_7d_mm": 7.0,
    "rain_next24h_mm": 2.7
   },
   {
    "tcode": "300903",
-   "rain_24h_mm": 0.2,
+   "rain_24h_mm": 0.1,
    "rain_7d_mm": 7.6,
-   "rain_next24h_mm": 3.3
+   "rain_next24h_mm": 3.4
   },
   {
    "tcode": "300904",
-   "rain_24h_mm": 0.2,
+   "rain_24h_mm": 0.1,
    "rain_7d_mm": 7.6,
-   "rain_next24h_mm": 3.3
+   "rain_next24h_mm": 3.4
   },
   {
    "tcode": "300905",
@@ -43,25 +43,25 @@
    "tcode": "300907",
    "rain_24h_mm": 0.0,
    "rain_7d_mm": 4.4,
-   "rain_next24h_mm": 2.8
+   "rain_next24h_mm": 2.9
   },
   {
    "tcode": "300908",
    "rain_24h_mm": 0.0,
    "rain_7d_mm": 6.0,
-   "rain_next24h_mm": 2.9
+   "rain_next24h_mm": 3.0
   },
   {
    "tcode": "300909",
    "rain_24h_mm": 0.0,
-   "rain_7d_mm": 7.3,
+   "rain_7d_mm": 7.2,
    "rain_next24h_mm": 1.3
   },
   {
    "tcode": "300914",
    "rain_24h_mm": 0.0,
    "rain_7d_mm": 6.0,
-   "rain_next24h_mm": 1.8
+   "rain_next24h_mm": 2.0
   },
   {
    "tcode": "301001",
@@ -71,7 +71,7 @@
   },
   {
    "tcode": "301002",
-   "rain_24h_mm": 0.3,
+   "rain_24h_mm": 0.2,
    "rain_7d_mm": 7.4,
    "rain_next24h_mm": 3.4
   },
@@ -119,7 +119,7 @@
   },
   {
    "tcode": "301010",
-   "rain_24h_mm": 0.3,
+   "rain_24h_mm": 0.2,
    "rain_7d_mm": 7.0,
    "rain_next24h_mm": 2.7
   },
@@ -131,7 +131,7 @@
   },
   {
    "tcode": "301012",
-   "rain_24h_mm": 0.3,
+   "rain_24h_mm": 0.2,
    "rain_7d_mm": 7.4,
    "rain_next24h_mm": 3.4
   },
