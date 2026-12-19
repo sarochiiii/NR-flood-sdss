@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-19T08:15:33+00:00",
+"updated_at":"2026-12-19T09:15:45+00:00",
 "bbox":[
 101.71793,
 14.879299999999999,
@@ -438,7 +438,7 @@
 }
 ],
 "status":{
-"rain":"ok",
-"waterlevel":"ok"
+"rain":"error: <urlopen error [Errno 111] Connection refused>",
+"waterlevel":"error: <urlopen error [Errno 111] Connection refused>"
 }
 }

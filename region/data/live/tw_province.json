@@ -1,9 +1,9 @@
 {
-"updated_at":"2026-12-19T08:15:55+00:00",
+"updated_at":"2026-12-19T09:15:48+00:00",
 "status":{
-"rain3d":"ok",
-"rain7d":"ok",
-"dams":"ok"
+"rain3d":"error: URLError",
+"rain7d":"error: URLError",
+"dams":"error: URLError"
 },
 "source":"ThaiWater (สสน.) provinces API, province_code=30",
 "rain3d":[
