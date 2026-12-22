@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updated_at": "2026-12-22T12:15:41+00:00",
+ "updated_at": "2026-12-22T13:15:39+00:00",
  "source": "Open-Meteo Forecast API",
  "tambon": [
   {
@@ -108,7 +108,7 @@
   {
    "tcode": "301008",
    "rain_24h_mm": 0.0,
-   "rain_7d_mm": 2.3,
+   "rain_7d_mm": 2.1,
    "rain_next24h_mm": 0.0
   },
   {
