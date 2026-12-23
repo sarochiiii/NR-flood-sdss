@@ -1,16 +1,80 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-23T07:15:36+00:00",
+ "updated_at": "2026-12-23T08:15:32+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
+   "code": "DEL_ridhydro_TM.202 (U/S), (D/S)",
+   "name": "Tเขื่อนพิมาย (U/S), (D/S)",
+   "level_m": 152.32,
+   "bank_m": 152.5,
+   "storage_pct": 99.88,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_TM.1A",
+   "name": "TM.1A (วัดใหม่อัมพร)",
+   "level_m": 209.06,
+   "bank_m": 210.52,
+   "storage_pct": 99.31,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_TM.195 (U/S), (D/S)",
+   "name": "T ขรน.กันผม (U/S), (D/S)",
+   "level_m": 166.45,
+   "bank_m": 167.73,
+   "storage_pct": 99.24,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_TM.194 (U/S), (D/S)",
+   "name": "T ขรน.มะเกลือใหม่ (U/S), (D/S)",
+   "level_m": 218.25,
+   "bank_m": 220.13,
+   "storage_pct": 99.15,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_TM.203",
+   "name": "T หลุมข้าว",
+   "level_m": 155.65,
+   "bank_m": 157.04,
+   "storage_pct": 99.11,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_TM.200 (U/S), (D/S)",
+   "name": "Tฝายยางบ้านส้ม (U/S), (D/S)",
+   "level_m": 161.98,
+   "bank_m": 164.81,
+   "storage_pct": 98.28,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_TM.201 (D/S)",
+   "name": "T ปตร.น้ำเค็ม (D/S)",
+   "level_m": 150.6,
+   "bank_m": 153.43,
+   "storage_pct": 98.16,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_TM.197 (D/S)",
+   "name": "T ปตร.ลำสะแทด (D/S)",
+   "level_m": 144.4,
+   "bank_m": 148.59,
+   "storage_pct": 97.18,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
    "code": "ONE022",
    "name": "คลองสามบาท บ้านกุดพิมาน",
-   "level_m": 201.48,
+   "level_m": 201.49,
    "bank_m": 201.97,
-   "storage_pct": 79.73,
-   "measured_at": "2026-12-23 14:00"
+   "storage_pct": 80.15,
+   "measured_at": "2026-12-23 14:30"
   },
   {
    "code": "M.164",
@@ -18,7 +82,7 @@
    "level_m": 176.56,
    "bank_m": 177.6,
    "storage_pct": 66.98,
-   "measured_at": "2026-12-23 13:00"
+   "measured_at": "2026-12-23 14:00"
   },
   {
    "code": "M.184",
@@ -26,7 +90,7 @@
    "level_m": 153.05,
    "bank_m": 155.3,
    "storage_pct": 60.53,
-   "measured_at": "2026-12-23 13:00"
+   "measured_at": "2026-12-23 14:00"
   },
   {
    "code": "M.188A",
@@ -34,14 +98,46 @@
    "level_m": 160.79,
    "bank_m": 162.6,
    "storage_pct": 55.09,
+   "measured_at": "2026-12-23 14:00"
+  },
+  {
+   "code": "DEL_ridhydro_M.184",
+   "name": "บ้านซึม",
+   "level_m": 153.05,
+   "bank_m": 155.99,
+   "storage_pct": 53.99,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_M.186",
+   "name": "บ้านโนนคอย",
+   "level_m": 160.78,
+   "bank_m": 163.11,
+   "storage_pct": 53.02,
    "measured_at": "2026-12-23 13:00"
   },
   {
    "code": "M.195",
    "name": "บ้านสัมฤทธิ์พัฒนา",
-   "level_m": 154.31,
+   "level_m": 154.3,
    "bank_m": 158.1,
-   "storage_pct": 49.53,
+   "storage_pct": 49.4,
+   "measured_at": "2026-12-23 14:00"
+  },
+  {
+   "code": "DEL_ridhydro_M.188A",
+   "name": "บ้านเพิ่ม",
+   "level_m": 160.79,
+   "bank_m": 163.31,
+   "storage_pct": 46.04,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_M.164",
+   "name": "ตำบลในเมือง",
+   "level_m": 176.56,
+   "bank_m": 179.61,
+   "storage_pct": 40.89,
    "measured_at": "2026-12-23 13:00"
   },
   {
@@ -50,7 +146,7 @@
    "level_m": 162.36,
    "bank_m": 167.7,
    "storage_pct": 40.0,
-   "measured_at": "2026-12-23 13:00"
+   "measured_at": "2026-12-23 14:00"
   },
   {
    "code": "MUN002",
@@ -58,7 +154,23 @@
    "level_m": 163.51,
    "bank_m": 167.83,
    "storage_pct": 37.85,
-   "measured_at": "2026-12-23 14:00"
+   "measured_at": "2026-12-23 14:30"
+  },
+  {
+   "code": "DEL_ridhydro_M.195",
+   "name": "บ้านสำเร็จ",
+   "level_m": 154.31,
+   "bank_m": 159.53,
+   "storage_pct": 35.64,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_M.2A",
+   "name": "บ้านด่านตะกา",
+   "level_m": 162.36,
+   "bank_m": 169.02,
+   "storage_pct": 34.83,
+   "measured_at": "2026-12-23 13:00"
   },
   {
    "code": "M.192",
@@ -66,7 +178,7 @@
    "level_m": 201.32,
    "bank_m": 203.9,
    "storage_pct": 30.83,
-   "measured_at": "2026-12-23 13:00"
+   "measured_at": "2026-12-23 14:00"
   },
   {
    "code": "M.191",
@@ -74,6 +186,22 @@
    "level_m": 192.91,
    "bank_m": 195.3,
    "storage_pct": 30.32,
+   "measured_at": "2026-12-23 14:00"
+  },
+  {
+   "code": "DEL_ridhydro_M.191",
+   "name": "บ้านโคกกรวด",
+   "level_m": 192.91,
+   "bank_m": 195.96,
+   "storage_pct": 25.43,
+   "measured_at": "2026-12-23 13:00"
+  },
+  {
+   "code": "DEL_ridhydro_M.192",
+   "name": "บ้านโนนค่า",
+   "level_m": 201.32,
+   "bank_m": 205.17,
+   "storage_pct": 23.0,
    "measured_at": "2026-12-23 13:00"
   }
  ]
