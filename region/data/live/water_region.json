@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-23T02:26:02+00:00",
+ "updated_at": "2026-12-23T03:15:45+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "level_m": 201.49,
    "bank_m": 201.97,
    "storage_pct": 80.15,
-   "measured_at": "2026-12-23 09:10"
+   "measured_at": "2026-12-23 10:00"
   },
   {
    "code": "M.164",
@@ -18,15 +18,15 @@
    "level_m": 176.57,
    "bank_m": 177.6,
    "storage_pct": 67.3,
-   "measured_at": "2026-12-23 07:00"
+   "measured_at": "2026-12-23 09:00"
   },
   {
    "code": "M.184",
    "name": "บ้านซึมพัฒนา",
-   "level_m": 153.06,
+   "level_m": 153.05,
    "bank_m": 155.3,
-   "storage_pct": 60.7,
-   "measured_at": "2026-12-23 07:00"
+   "storage_pct": 60.53,
+   "measured_at": "2026-12-23 09:00"
   },
   {
    "code": "M.188A",
@@ -34,7 +34,7 @@
    "level_m": 160.79,
    "bank_m": 162.6,
    "storage_pct": 55.09,
-   "measured_at": "2026-12-23 07:00"
+   "measured_at": "2026-12-23 09:00"
   },
   {
    "code": "M.195",
@@ -42,23 +42,23 @@
    "level_m": 154.31,
    "bank_m": 158.1,
    "storage_pct": 49.53,
-   "measured_at": "2026-12-23 07:00"
+   "measured_at": "2026-12-23 09:00"
   },
   {
    "code": "M.2A",
    "name": "บ้านด่านกะตา",
-   "level_m": 162.43,
+   "level_m": 162.4,
    "bank_m": 167.7,
-   "storage_pct": 40.79,
-   "measured_at": "2026-12-23 07:00"
+   "storage_pct": 40.45,
+   "measured_at": "2026-12-23 09:00"
   },
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
-   "level_m": 163.55,
+   "level_m": 163.54,
    "bank_m": 167.83,
-   "storage_pct": 38.48,
-   "measured_at": "2026-12-23 09:10"
+   "storage_pct": 38.31,
+   "measured_at": "2026-12-23 10:00"
   },
   {
    "code": "M.192",
@@ -66,15 +66,15 @@
    "level_m": 201.35,
    "bank_m": 203.9,
    "storage_pct": 31.64,
-   "measured_at": "2026-12-23 07:00"
+   "measured_at": "2026-12-23 09:00"
   },
   {
    "code": "M.191",
    "name": "บ้านโคกกรวด",
-   "level_m": 192.82,
+   "level_m": 192.87,
    "bank_m": 195.3,
-   "storage_pct": 27.7,
-   "measured_at": "2026-12-23 07:00"
+   "storage_pct": 29.15,
+   "measured_at": "2026-12-23 09:00"
   }
  ]
 }
