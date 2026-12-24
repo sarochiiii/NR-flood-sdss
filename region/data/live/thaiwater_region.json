@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-24T03:15:35+00:00",
+"updated_at":"2026-12-24T03:19:16+00:00",
 "bbox":[
 101.71793,
 14.879299999999999,
@@ -437,11 +437,59 @@
 "amphoe":"สูงเนิน"
 },
 {
+"code":"TM.1A",
+"name":"TM.1A (วัดใหม่อัมพร)",
+"lat":14.90168,
+"lon":101.81711,
+"level_msl":209.02,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2026-12-24 09:00",
+"amphoe":"สูงเนิน"
+},
+{
+"code":"TM.200 (U/S), (D/S)",
+"name":"Tฝายยางบ้านส้ม (U/S), (D/S)",
+"lat":15.021915,
+"lon":102.280485,
+"level_msl":161.97,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2026-12-24 09:00",
+"amphoe":"เฉลิมพระเกียรติ"
+},
+{
 "code":"TM.202 (U/S), (D/S)",
 "name":"Tเขื่อนพิมาย (U/S), (D/S)",
 "lat":15.22783,
 "lon":102.50134,
 "level_msl":152.3,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2026-12-24 09:00",
+"amphoe":"พิมาย"
+},
+{
+"code":"TM.194 (U/S), (D/S)",
+"name":"T ขรน.มะเกลือใหม่ (U/S), (D/S)",
+"lat":14.88003,
+"lon":101.76168,
+"level_msl":218.23,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2026-12-24 09:00",
+"amphoe":"สูงเนิน"
+},
+{
+"code":"TM.197 (D/S)",
+"name":"T ปตร.ลำสะแทด (D/S)",
+"lat":15.41585,
+"lon":102.57328,
+"level_msl":144.4,
 "bank_msl":null,
 "storage_pct":null,
 "discharge":null,
@@ -471,54 +519,6 @@
 "discharge":null,
 "measured_at":"2026-12-24 09:00",
 "amphoe":"โนนสูง"
-},
-{
-"code":"TM.197 (D/S)",
-"name":"T ปตร.ลำสะแทด (D/S)",
-"lat":15.41585,
-"lon":102.57328,
-"level_msl":144.4,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2026-12-24 09:00",
-"amphoe":"พิมาย"
-},
-{
-"code":"TM.194 (U/S), (D/S)",
-"name":"T ขรน.มะเกลือใหม่ (U/S), (D/S)",
-"lat":14.88003,
-"lon":101.76168,
-"level_msl":218.23,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2026-12-24 09:00",
-"amphoe":"สูงเนิน"
-},
-{
-"code":"TM.1A",
-"name":"TM.1A (วัดใหม่อัมพร)",
-"lat":14.90168,
-"lon":101.81711,
-"level_msl":209.02,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2026-12-24 09:00",
-"amphoe":"สูงเนิน"
-},
-{
-"code":"TM.200 (U/S), (D/S)",
-"name":"Tฝายยางบ้านส้ม (U/S), (D/S)",
-"lat":15.021915,
-"lon":102.280485,
-"level_msl":161.97,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2026-12-24 09:00",
-"amphoe":"เฉลิมพระเกียรติ"
 },
 {
 "code":"TM.195 (U/S), (D/S)",
