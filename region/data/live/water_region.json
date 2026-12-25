@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-25T17:15:36+00:00",
+ "updated_at": "2026-12-25T18:15:33+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "level_m": 201.5,
    "bank_m": 201.97,
    "storage_pct": 80.57,
-   "measured_at": "2026-12-26 00:00"
+   "measured_at": "2026-12-26 01:00"
   },
   {
    "code": "M.164",
@@ -58,7 +58,7 @@
    "level_m": 163.57,
    "bank_m": 167.83,
    "storage_pct": 38.84,
-   "measured_at": "2026-12-26 00:00"
+   "measured_at": "2026-12-26 01:00"
   },
   {
    "code": "M.192",
@@ -77,36 +77,20 @@
    "measured_at": "2026-12-25 18:00"
   },
   {
-   "code": "TM.202 (U/S), (D/S)",
-   "name": "Tเขื่อนพิมาย (U/S), (D/S)",
-   "level_m": 152.23,
+   "code": "TM.194 (U/S), (D/S)",
+   "name": "T ขรน.มะเกลือใหม่ (U/S), (D/S)",
+   "level_m": 218.25,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-25 23:00"
+   "measured_at": "2026-12-26 00:00"
   },
   {
-   "code": "TM.203",
-   "name": "T หลุมข้าว",
-   "level_m": 155.64,
+   "code": "TM.1A",
+   "name": "TM.1A (วัดใหม่อัมพร)",
+   "level_m": 209.03,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-25 23:00"
-  },
-  {
-   "code": "TM.200 (U/S), (D/S)",
-   "name": "Tฝายยางบ้านส้ม (U/S), (D/S)",
-   "level_m": 161.96,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-25 23:00"
-  },
-  {
-   "code": "TM.201 (D/S)",
-   "name": "T ปตร.น้ำเค็ม (D/S)",
-   "level_m": 150.37,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-25 23:00"
+   "measured_at": "2026-12-26 00:00"
   },
   {
    "code": "TM.197 (D/S)",
@@ -114,23 +98,31 @@
    "level_m": 144.4,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-25 23:00"
+   "measured_at": "2026-12-26 00:00"
   },
   {
-   "code": "TM.194 (U/S), (D/S)",
-   "name": "T ขรน.มะเกลือใหม่ (U/S), (D/S)",
-   "level_m": 218.24,
+   "code": "TM.200 (U/S), (D/S)",
+   "name": "Tฝายยางบ้านส้ม (U/S), (D/S)",
+   "level_m": 161.96,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-25 23:00"
+   "measured_at": "2026-12-26 00:00"
   },
   {
-   "code": "TM.1A",
-   "name": "TM.1A (วัดใหม่อัมพร)",
-   "level_m": 209.02,
+   "code": "TM.203",
+   "name": "T หลุมข้าว",
+   "level_m": 155.64,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-25 23:00"
+   "measured_at": "2026-12-26 00:00"
+  },
+  {
+   "code": "TM.201 (D/S)",
+   "name": "T ปตร.น้ำเค็ม (D/S)",
+   "level_m": 150.37,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-26 00:00"
   },
   {
    "code": "TM.195 (U/S), (D/S)",
@@ -138,7 +130,15 @@
    "level_m": 166.53,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-25 23:00"
+   "measured_at": "2026-12-26 00:00"
+  },
+  {
+   "code": "TM.202 (U/S), (D/S)",
+   "name": "Tเขื่อนพิมาย (U/S), (D/S)",
+   "level_m": 152.23,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-26 00:00"
   }
  ]
 }
