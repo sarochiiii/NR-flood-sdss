@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-25T03:15:35+00:00",
+ "updated_at": "2026-12-25T04:15:34+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "level_m": 201.48,
    "bank_m": 201.97,
    "storage_pct": 79.73,
-   "measured_at": "2026-12-25 10:00"
+   "measured_at": "2026-12-25 11:00"
   },
   {
    "code": "M.164",
@@ -18,7 +18,7 @@
    "level_m": 176.54,
    "bank_m": 177.6,
    "storage_pct": 66.35,
-   "measured_at": "2026-12-25 09:00"
+   "measured_at": "2026-12-25 10:00"
   },
   {
    "code": "M.184",
@@ -26,7 +26,7 @@
    "level_m": 153.04,
    "bank_m": 155.3,
    "storage_pct": 60.35,
-   "measured_at": "2026-12-25 09:00"
+   "measured_at": "2026-12-25 10:00"
   },
   {
    "code": "M.188A",
@@ -34,7 +34,7 @@
    "level_m": 160.78,
    "bank_m": 162.6,
    "storage_pct": 54.04,
-   "measured_at": "2026-12-25 09:00"
+   "measured_at": "2026-12-25 10:00"
   },
   {
    "code": "M.195",
@@ -42,7 +42,7 @@
    "level_m": 154.27,
    "bank_m": 158.1,
    "storage_pct": 42.66,
-   "measured_at": "2026-12-25 09:00"
+   "measured_at": "2026-12-25 10:00"
   },
   {
    "code": "M.2A",
@@ -50,15 +50,15 @@
    "level_m": 162.43,
    "bank_m": 167.7,
    "storage_pct": 40.79,
-   "measured_at": "2026-12-25 09:00"
+   "measured_at": "2026-12-25 10:00"
   },
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
-   "level_m": 163.58,
+   "level_m": 163.57,
    "bank_m": 167.83,
-   "storage_pct": 38.87,
-   "measured_at": "2026-12-25 10:00"
+   "storage_pct": 38.84,
+   "measured_at": "2026-12-25 11:00"
   },
   {
    "code": "M.192",
@@ -66,47 +66,15 @@
    "level_m": 201.08,
    "bank_m": 203.9,
    "storage_pct": 24.4,
-   "measured_at": "2026-12-25 09:00"
+   "measured_at": "2026-12-25 10:00"
   },
   {
    "code": "M.191",
    "name": "บ้านโคกกรวด",
-   "level_m": 192.48,
+   "level_m": 192.62,
    "bank_m": 195.3,
-   "storage_pct": 17.78,
-   "measured_at": "2026-12-25 09:00"
-  },
-  {
-   "code": "TM.203",
-   "name": "T หลุมข้าว",
-   "level_m": 155.64,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-25 09:00"
-  },
-  {
-   "code": "TM.197 (D/S)",
-   "name": "T ปตร.ลำสะแทด (D/S)",
-   "level_m": 144.39,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-25 09:00"
-  },
-  {
-   "code": "TM.202 (U/S), (D/S)",
-   "name": "Tเขื่อนพิมาย (U/S), (D/S)",
-   "level_m": 152.26,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-25 09:00"
-  },
-  {
-   "code": "TM.201 (D/S)",
-   "name": "T ปตร.น้ำเค็ม (D/S)",
-   "level_m": 150.42,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-25 09:00"
+   "storage_pct": 21.87,
+   "measured_at": "2026-12-25 10:00"
   },
   {
    "code": "TM.194 (U/S), (D/S)",
@@ -114,15 +82,15 @@
    "level_m": 218.23,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-25 09:00"
+   "measured_at": "2026-12-25 10:00"
   },
   {
    "code": "TM.1A",
    "name": "TM.1A (วัดใหม่อัมพร)",
-   "level_m": 209.05,
+   "level_m": 209.03,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-25 09:00"
+   "measured_at": "2026-12-25 10:00"
   },
   {
    "code": "TM.200 (U/S), (D/S)",
@@ -130,7 +98,39 @@
    "level_m": 161.96,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-25 09:00"
+   "measured_at": "2026-12-25 10:00"
+  },
+  {
+   "code": "TM.197 (D/S)",
+   "name": "T ปตร.ลำสะแทด (D/S)",
+   "level_m": 144.4,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-25 10:00"
+  },
+  {
+   "code": "TM.201 (D/S)",
+   "name": "T ปตร.น้ำเค็ม (D/S)",
+   "level_m": 150.42,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-25 10:00"
+  },
+  {
+   "code": "TM.202 (U/S), (D/S)",
+   "name": "Tเขื่อนพิมาย (U/S), (D/S)",
+   "level_m": 152.26,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-25 10:00"
+  },
+  {
+   "code": "TM.203",
+   "name": "T หลุมข้าว",
+   "level_m": 155.64,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-25 10:00"
   },
   {
    "code": "TM.195 (U/S), (D/S)",
@@ -138,7 +138,7 @@
    "level_m": 166.57,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-25 09:00"
+   "measured_at": "2026-12-25 10:00"
   }
  ]
 }
