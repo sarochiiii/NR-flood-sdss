@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-26T13:12:43+00:00",
+"updated_at":"2026-12-26T13:15:36+00:00",
 "bbox":[
 101.71793,
 14.879299999999999,
@@ -449,6 +449,18 @@
 "amphoe":"สูงเนิน"
 },
 {
+"code":"TM.203",
+"name":"T หลุมข้าว",
+"lat":15.24712,
+"lon":102.34881,
+"level_msl":155.63,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2026-12-26 19:00",
+"amphoe":"โนนสูง"
+},
+{
 "code":"TM.197 (D/S)",
 "name":"T ปตร.ลำสะแทด (D/S)",
 "lat":15.41585,
@@ -461,11 +473,11 @@
 "amphoe":"พิมาย"
 },
 {
-"code":"TM.200 (U/S), (D/S)",
-"name":"Tฝายยางบ้านส้ม (U/S), (D/S)",
-"lat":15.021915,
-"lon":102.280485,
-"level_msl":161.95,
+"code":"TM.195 (U/S), (D/S)",
+"name":"T ขรน.กันผม (U/S), (D/S)",
+"lat":15.014,
+"lon":102.23379,
+"level_msl":166.47,
 "bank_msl":null,
 "storage_pct":null,
 "discharge":null,
@@ -485,11 +497,11 @@
 "amphoe":"สูงเนิน"
 },
 {
-"code":"TM.195 (U/S), (D/S)",
-"name":"T ขรน.กันผม (U/S), (D/S)",
-"lat":15.014,
-"lon":102.23379,
-"level_msl":166.47,
+"code":"TM.200 (U/S), (D/S)",
+"name":"Tฝายยางบ้านส้ม (U/S), (D/S)",
+"lat":15.021915,
+"lon":102.280485,
+"level_msl":161.95,
 "bank_msl":null,
 "storage_pct":null,
 "discharge":null,
@@ -519,18 +531,6 @@
 "discharge":null,
 "measured_at":"2026-12-26 19:00",
 "amphoe":"พิมาย"
-},
-{
-"code":"TM.203",
-"name":"T หลุมข้าว",
-"lat":15.24712,
-"lon":102.34881,
-"level_msl":155.63,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2026-12-26 19:00",
-"amphoe":"โนนสูง"
 }
 ],
 "status":{
