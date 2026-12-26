@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updated_at": "2026-12-25T20:15:37+00:00",
+ "updated_at": "2026-12-26T00:03:45+00:00",
  "model": "ecmwf_ifs025",
  "source": "ECMWF IFS ผ่าน Open-Meteo (CC BY 4.0)",
  "point": {
