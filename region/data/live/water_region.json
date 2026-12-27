@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-27T01:33:11+00:00",
+ "updated_at": "2026-12-27T02:15:31+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "level_m": 201.49,
    "bank_m": 201.97,
    "storage_pct": 80.15,
-   "measured_at": "2026-12-27 08:20"
+   "measured_at": "2026-12-27 09:00"
   },
   {
    "code": "M.164",
@@ -55,10 +55,10 @@
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
-   "level_m": 163.57,
+   "level_m": 163.56,
    "bank_m": 167.83,
-   "storage_pct": 38.74,
-   "measured_at": "2026-12-27 08:20"
+   "storage_pct": 38.7,
+   "measured_at": "2026-12-27 09:00"
   },
   {
    "code": "M.191",
@@ -79,26 +79,10 @@
   {
    "code": "TM.195 (U/S), (D/S)",
    "name": "T ขรน.กันผม (U/S), (D/S)",
-   "level_m": 166.39,
+   "level_m": 166.4,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-27 07:00"
-  },
-  {
-   "code": "TM.197 (D/S)",
-   "name": "T ปตร.ลำสะแทด (D/S)",
-   "level_m": 144.4,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-27 07:00"
-  },
-  {
-   "code": "TM.201 (D/S)",
-   "name": "T ปตร.น้ำเค็ม (D/S)",
-   "level_m": 150.33,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-27 07:00"
+   "measured_at": "2026-12-27 08:00"
   },
   {
    "code": "TM.1A",
@@ -106,7 +90,7 @@
    "level_m": 209.03,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-27 07:00"
+   "measured_at": "2026-12-27 08:00"
   },
   {
    "code": "TM.200 (U/S), (D/S)",
@@ -114,7 +98,7 @@
    "level_m": 161.93,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-27 07:00"
+   "measured_at": "2026-12-27 08:00"
   },
   {
    "code": "TM.194 (U/S), (D/S)",
@@ -122,15 +106,7 @@
    "level_m": 218.23,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-27 07:00"
-  },
-  {
-   "code": "TM.203",
-   "name": "T หลุมข้าว",
-   "level_m": 155.63,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-27 07:00"
+   "measured_at": "2026-12-27 08:00"
   },
   {
    "code": "TM.202 (U/S), (D/S)",
@@ -138,7 +114,31 @@
    "level_m": 152.15,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-27 07:00"
+   "measured_at": "2026-12-27 08:00"
+  },
+  {
+   "code": "TM.201 (D/S)",
+   "name": "T ปตร.น้ำเค็ม (D/S)",
+   "level_m": 150.33,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-27 08:00"
+  },
+  {
+   "code": "TM.197 (D/S)",
+   "name": "T ปตร.ลำสะแทด (D/S)",
+   "level_m": 144.4,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-27 08:00"
+  },
+  {
+   "code": "TM.203",
+   "name": "T หลุมข้าว",
+   "level_m": 155.63,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-27 08:00"
   }
  ]
 }
