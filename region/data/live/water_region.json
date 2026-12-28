@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-28T20:03:58+00:00",
+ "updated_at": "2026-12-28T20:15:54+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "level_m": 201.49,
    "bank_m": 201.97,
    "storage_pct": 80.15,
-   "measured_at": "2026-12-29 02:50"
+   "measured_at": "2026-12-29 03:00"
   },
   {
    "code": "M.164",
@@ -58,7 +58,7 @@
    "level_m": 163.59,
    "bank_m": 167.83,
    "storage_pct": 39.08,
-   "measured_at": "2026-12-29 02:50"
+   "measured_at": "2026-12-29 03:00"
   },
   {
    "code": "M.191",
@@ -77,6 +77,14 @@
    "measured_at": "2026-12-28 23:00"
   },
   {
+   "code": "TM.197 (D/S)",
+   "name": "T ปตร.ลำสะแทด (D/S)",
+   "level_m": 144.4,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-29 02:00"
+  },
+  {
    "code": "TM.194 (U/S), (D/S)",
    "name": "T ขรน.มะเกลือใหม่ (U/S), (D/S)",
    "level_m": 218.23,
@@ -93,17 +101,9 @@
    "measured_at": "2026-12-29 02:00"
   },
   {
-   "code": "TM.200 (U/S), (D/S)",
-   "name": "Tฝายยางบ้านส้ม (U/S), (D/S)",
-   "level_m": 161.91,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-29 02:00"
-  },
-  {
-   "code": "TM.197 (D/S)",
-   "name": "T ปตร.ลำสะแทด (D/S)",
-   "level_m": 144.4,
+   "code": "TM.195 (U/S), (D/S)",
+   "name": "T ขรน.กันผม (U/S), (D/S)",
+   "level_m": 166.35,
    "bank_m": null,
    "storage_pct": null,
    "measured_at": "2026-12-29 02:00"
@@ -125,17 +125,17 @@
    "measured_at": "2026-12-29 02:00"
   },
   {
-   "code": "TM.203",
-   "name": "T หลุมข้าว",
-   "level_m": 155.61,
+   "code": "TM.200 (U/S), (D/S)",
+   "name": "Tฝายยางบ้านส้ม (U/S), (D/S)",
+   "level_m": 161.91,
    "bank_m": null,
    "storage_pct": null,
    "measured_at": "2026-12-29 02:00"
   },
   {
-   "code": "TM.195 (U/S), (D/S)",
-   "name": "T ขรน.กันผม (U/S), (D/S)",
-   "level_m": 166.35,
+   "code": "TM.203",
+   "name": "T หลุมข้าว",
+   "level_m": 155.61,
    "bank_m": null,
    "storage_pct": null,
    "measured_at": "2026-12-29 02:00"
