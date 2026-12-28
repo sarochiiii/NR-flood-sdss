@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-28T04:16:04+00:00",
+ "updated_at": "2026-12-28T05:15:57+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,15 +10,15 @@
    "level_m": 201.47,
    "bank_m": 201.97,
    "storage_pct": 79.32,
-   "measured_at": "2026-12-28 11:00"
+   "measured_at": "2026-12-28 12:00"
   },
   {
    "code": "M.164",
    "name": "ตำบลในเมือง",
-   "level_m": 176.52,
+   "level_m": 176.51,
    "bank_m": 177.6,
-   "storage_pct": 65.71,
-   "measured_at": "2026-12-28 10:00"
+   "storage_pct": 65.4,
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "M.184",
@@ -26,15 +26,15 @@
    "level_m": 153.03,
    "bank_m": 155.3,
    "storage_pct": 60.18,
-   "measured_at": "2026-12-28 10:00"
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "M.188A",
    "name": "บ้านเพิ่ม",
-   "level_m": 160.78,
+   "level_m": 160.77,
    "bank_m": 162.6,
-   "storage_pct": 54.04,
-   "measured_at": "2026-12-28 10:00"
+   "storage_pct": 53.79,
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "M.195",
@@ -42,7 +42,7 @@
    "level_m": 154.26,
    "bank_m": 158.1,
    "storage_pct": 42.51,
-   "measured_at": "2026-12-28 10:00"
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "M.2A",
@@ -50,39 +50,39 @@
    "level_m": 162.43,
    "bank_m": 167.7,
    "storage_pct": 40.79,
-   "measured_at": "2026-12-28 10:00"
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
    "level_m": 163.58,
    "bank_m": 167.83,
-   "storage_pct": 38.94,
-   "measured_at": "2026-12-28 11:00"
+   "storage_pct": 38.87,
+   "measured_at": "2026-12-28 12:00"
   },
   {
    "code": "M.191",
    "name": "บ้านโคกกรวด",
-   "level_m": 192.66,
+   "level_m": 192.65,
    "bank_m": 195.3,
-   "storage_pct": 23.03,
-   "measured_at": "2026-12-28 10:00"
+   "storage_pct": 22.74,
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "M.192",
    "name": "บ้านโนนค่า",
-   "level_m": 200.6,
+   "level_m": 200.57,
    "bank_m": 203.9,
-   "storage_pct": 11.53,
-   "measured_at": "2026-12-28 10:00"
+   "storage_pct": 10.72,
+   "measured_at": "2026-12-28 11:00"
   },
   {
-   "code": "TM.197 (D/S)",
-   "name": "T ปตร.ลำสะแทด (D/S)",
-   "level_m": 144.4,
+   "code": "TM.195 (U/S), (D/S)",
+   "name": "T ขรน.กันผม (U/S), (D/S)",
+   "level_m": 166.41,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 10:00"
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "TM.1A",
@@ -90,15 +90,7 @@
    "level_m": 209.01,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 10:00"
-  },
-  {
-   "code": "TM.200 (U/S), (D/S)",
-   "name": "Tฝายยางบ้านส้ม (U/S), (D/S)",
-   "level_m": 161.92,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-28 10:00"
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "TM.194 (U/S), (D/S)",
@@ -106,15 +98,15 @@
    "level_m": 218.23,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 10:00"
+   "measured_at": "2026-12-28 11:00"
   },
   {
-   "code": "TM.195 (U/S), (D/S)",
-   "name": "T ขรน.กันผม (U/S), (D/S)",
-   "level_m": 166.39,
+   "code": "TM.197 (D/S)",
+   "name": "T ปตร.ลำสะแทด (D/S)",
+   "level_m": 144.4,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 10:00"
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "TM.202 (U/S), (D/S)",
@@ -122,7 +114,7 @@
    "level_m": 152.09,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 10:00"
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "TM.201 (D/S)",
@@ -130,7 +122,7 @@
    "level_m": 150.33,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 10:00"
+   "measured_at": "2026-12-28 11:00"
   },
   {
    "code": "TM.203",
@@ -138,7 +130,15 @@
    "level_m": 155.62,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 10:00"
+   "measured_at": "2026-12-28 11:00"
+  },
+  {
+   "code": "TM.200 (U/S), (D/S)",
+   "name": "Tฝายยางบ้านส้ม (U/S), (D/S)",
+   "level_m": 161.92,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-28 11:00"
   }
  ]
 }
