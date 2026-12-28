@@ -1,16 +1,16 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-28T00:15:54+00:00",
+ "updated_at": "2026-12-28T01:12:06+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
    "code": "ONE022",
    "name": "คลองสามบาท บ้านกุดพิมาน",
-   "level_m": 201.5,
+   "level_m": 201.49,
    "bank_m": 201.97,
-   "storage_pct": 80.57,
-   "measured_at": "2026-12-28 07:00"
+   "storage_pct": 80.15,
+   "measured_at": "2026-12-28 08:00"
   },
   {
    "code": "M.164",
@@ -18,7 +18,7 @@
    "level_m": 176.52,
    "bank_m": 177.6,
    "storage_pct": 65.71,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "M.184",
@@ -26,7 +26,7 @@
    "level_m": 153.03,
    "bank_m": 155.3,
    "storage_pct": 60.18,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "M.188A",
@@ -34,7 +34,7 @@
    "level_m": 160.77,
    "bank_m": 162.6,
    "storage_pct": 53.79,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "M.195",
@@ -42,7 +42,7 @@
    "level_m": 154.26,
    "bank_m": 158.1,
    "storage_pct": 42.51,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "M.2A",
@@ -50,7 +50,7 @@
    "level_m": 162.43,
    "bank_m": 167.7,
    "storage_pct": 40.79,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "MUN002",
@@ -58,7 +58,7 @@
    "level_m": 163.59,
    "bank_m": 167.83,
    "storage_pct": 39.06,
-   "measured_at": "2026-12-28 07:00"
+   "measured_at": "2026-12-28 08:00"
   },
   {
    "code": "M.191",
@@ -66,15 +66,15 @@
    "level_m": 192.66,
    "bank_m": 195.3,
    "storage_pct": 23.03,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "M.192",
    "name": "บ้านโนนค่า",
-   "level_m": 200.71,
+   "level_m": 200.69,
    "bank_m": 203.9,
-   "storage_pct": 14.48,
-   "measured_at": "2026-12-28 06:00"
+   "storage_pct": 13.94,
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "TM.200 (U/S), (D/S)",
@@ -82,15 +82,23 @@
    "level_m": 161.92,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
+  },
+  {
+   "code": "TM.195 (U/S), (D/S)",
+   "name": "T ขรน.กันผม (U/S), (D/S)",
+   "level_m": 166.34,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "TM.202 (U/S), (D/S)",
    "name": "Tเขื่อนพิมาย (U/S), (D/S)",
-   "level_m": 152.1,
+   "level_m": 152.09,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "TM.203",
@@ -98,23 +106,7 @@
    "level_m": 155.62,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 06:00"
-  },
-  {
-   "code": "TM.201 (D/S)",
-   "name": "T ปตร.น้ำเค็ม (D/S)",
-   "level_m": 150.33,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-28 06:00"
-  },
-  {
-   "code": "TM.195 (U/S), (D/S)",
-   "name": "T ขรน.กันผม (U/S), (D/S)",
-   "level_m": 166.36,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "TM.194 (U/S), (D/S)",
@@ -122,15 +114,15 @@
    "level_m": 218.23,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
   },
   {
-   "code": "TM.1A",
-   "name": "TM.1A (วัดใหม่อัมพร)",
-   "level_m": 209.03,
+   "code": "TM.201 (D/S)",
+   "name": "T ปตร.น้ำเค็ม (D/S)",
+   "level_m": 150.33,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
   },
   {
    "code": "TM.197 (D/S)",
@@ -138,7 +130,15 @@
    "level_m": 144.4,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-28 06:00"
+   "measured_at": "2026-12-28 07:00"
+  },
+  {
+   "code": "TM.1A",
+   "name": "TM.1A (วัดใหม่อัมพร)",
+   "level_m": 209.03,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-28 07:00"
   }
  ]
 }
