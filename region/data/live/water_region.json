@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-29T14:16:24+00:00",
+ "updated_at": "2026-12-29T15:16:23+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "level_m": 201.47,
    "bank_m": 201.97,
    "storage_pct": 79.32,
-   "measured_at": "2026-12-29 21:00"
+   "measured_at": "2026-12-29 22:00"
   },
   {
    "code": "M.164",
@@ -55,10 +55,10 @@
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
-   "level_m": 163.61,
+   "level_m": 163.62,
    "bank_m": 167.83,
-   "storage_pct": 39.29,
-   "measured_at": "2026-12-29 21:00"
+   "storage_pct": 39.43,
+   "measured_at": "2026-12-29 22:00"
   },
   {
    "code": "M.191",
@@ -77,12 +77,12 @@
    "measured_at": "2026-12-29 18:00"
   },
   {
-   "code": "TM.197 (D/S)",
-   "name": "T ปตร.ลำสะแทด (D/S)",
-   "level_m": 144.4,
+   "code": "TM.194 (U/S), (D/S)",
+   "name": "T ขรน.มะเกลือใหม่ (U/S), (D/S)",
+   "level_m": 218.26,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 20:00"
+   "measured_at": "2026-12-29 21:00"
   },
   {
    "code": "TM.1A",
@@ -90,15 +90,23 @@
    "level_m": 209.05,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 20:00"
+   "measured_at": "2026-12-29 21:00"
   },
   {
-   "code": "TM.194 (U/S), (D/S)",
-   "name": "T ขรน.มะเกลือใหม่ (U/S), (D/S)",
-   "level_m": 218.25,
+   "code": "TM.197 (D/S)",
+   "name": "T ปตร.ลำสะแทด (D/S)",
+   "level_m": 144.4,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 20:00"
+   "measured_at": "2026-12-29 21:00"
+  },
+  {
+   "code": "TM.201 (D/S)",
+   "name": "T ปตร.น้ำเค็ม (D/S)",
+   "level_m": 150.38,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-29 21:00"
   },
   {
    "code": "TM.200 (U/S), (D/S)",
@@ -106,15 +114,7 @@
    "level_m": 161.91,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 20:00"
-  },
-  {
-   "code": "TM.195 (U/S), (D/S)",
-   "name": "T ขรน.กันผม (U/S), (D/S)",
-   "level_m": 166.43,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-29 20:00"
+   "measured_at": "2026-12-29 21:00"
   },
   {
    "code": "TM.202 (U/S), (D/S)",
@@ -122,15 +122,7 @@
    "level_m": 152.03,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 20:00"
-  },
-  {
-   "code": "TM.201 (D/S)",
-   "name": "T ปตร.น้ำเค็ม (D/S)",
-   "level_m": 150.37,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-29 20:00"
+   "measured_at": "2026-12-29 21:00"
   },
   {
    "code": "TM.203",
@@ -138,7 +130,15 @@
    "level_m": 149.07,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 20:00"
+   "measured_at": "2026-12-29 21:00"
+  },
+  {
+   "code": "TM.195 (U/S), (D/S)",
+   "name": "T ขรน.กันผม (U/S), (D/S)",
+   "level_m": 166.41,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-29 21:00"
   }
  ]
 }
