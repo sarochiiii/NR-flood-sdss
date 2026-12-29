@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-29T18:52:43+00:00",
+"updated_at":"2026-12-29T19:16:18+00:00",
 "bbox":[
 101.71793,
 14.879299999999999,
@@ -19,10 +19,10 @@
 "agency":"ปภ."
 },
 {
-"id":1100942,
-"name":"ศาลาประชาคม ม.7 บ้านโนนมันเทศ",
-"lat":15.0378,
-"lon":102.27926,
+"id":1137109,
+"name":"บ้าน ผช.ผญ. หมู่ 2 บ้านตระกูดขี้เหล็ก",
+"lat":15.088691,
+"lon":102.356878,
 "rain_24h":0.1,
 "rain_1h":null,
 "time":"2026-12-30 00:50",
@@ -30,10 +30,10 @@
 "agency":"ปภ."
 },
 {
-"id":1137109,
-"name":"บ้าน ผช.ผญ. หมู่ 2 บ้านตระกูดขี้เหล็ก",
-"lat":15.088691,
-"lon":102.356878,
+"id":1100942,
+"name":"ศาลาประชาคม ม.7 บ้านโนนมันเทศ",
+"lat":15.0378,
+"lon":102.27926,
 "rain_24h":0.1,
 "rain_1h":null,
 "time":"2026-12-30 00:50",
@@ -112,8 +112,8 @@
 "lat":15.240714,
 "lon":101.786194,
 "rain_24h":0.0,
-"rain_1h":0.0,
-"time":"2026-12-29 18:00",
+"rain_1h":null,
+"time":"2026-12-30 01:00",
 "amphoe":"ด่านขุนทด",
 "agency":"สสน."
 },
@@ -190,7 +190,7 @@
 "lon":101.76168,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2026-12-30 00:00",
+"time":"2026-12-30 01:00",
 "amphoe":"สูงเนิน",
 "agency":"ชป."
 },
@@ -201,7 +201,7 @@
 "lon":102.054758,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2026-12-30 00:00",
+"time":"2026-12-30 01:00",
 "amphoe":"เมืองนครราชสีมา",
 "agency":"ชป."
 },
@@ -212,7 +212,7 @@
 "lon":102.40242,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2026-12-30 00:00",
+"time":"2026-12-30 01:00",
 "amphoe":"จักราช",
 "agency":"ชป."
 },
@@ -223,7 +223,7 @@
 "lon":102.50055,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2026-12-30 00:00",
+"time":"2026-12-30 01:00",
 "amphoe":"พิมาย",
 "agency":"ชป."
 },
@@ -234,7 +234,7 @@
 "lon":102.50134,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2026-12-30 00:00",
+"time":"2026-12-30 01:00",
 "amphoe":"พิมาย",
 "agency":"ชป."
 },
@@ -245,7 +245,7 @@
 "lon":102.328184,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2026-12-30 00:00",
+"time":"2026-12-30 01:00",
 "amphoe":"คง",
 "agency":"ชป."
 },
@@ -256,7 +256,7 @@
 "lon":102.34881,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2026-12-30 00:00",
+"time":"2026-12-30 01:00",
 "amphoe":"โนนสูง",
 "agency":"ชป."
 },
@@ -333,11 +333,11 @@
 "name":"คลองสามบาท บ้านกุดพิมาน",
 "lat":15.31065,
 "lon":101.74405,
-"level_msl":201.47,
+"level_msl":201.48,
 "bank_msl":201.97,
-"storage_pct":79.32,
+"storage_pct":79.73,
 "discharge":null,
-"measured_at":"2026-12-30 01:40",
+"measured_at":"2026-12-30 02:00",
 "amphoe":"ด่านขุนทด"
 },
 {
@@ -409,7 +409,7 @@
 "bank_msl":167.83,
 "storage_pct":39.75,
 "discharge":null,
-"measured_at":"2026-12-30 01:40",
+"measured_at":"2026-12-30 02:00",
 "amphoe":"เฉลิมพระเกียรติ"
 },
 {
@@ -435,6 +435,66 @@
 "discharge":null,
 "measured_at":"2026-12-29 23:00",
 "amphoe":"สูงเนิน"
+},
+{
+"code":"TM.197 (D/S)",
+"name":"T ปตร.ลำสะแทด (D/S)",
+"lat":15.41585,
+"lon":102.57328,
+"level_msl":144.4,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2026-12-30 01:00",
+"amphoe":"พิมาย"
+},
+{
+"code":"TM.1A",
+"name":"TM.1A (วัดใหม่อัมพร)",
+"lat":14.90168,
+"lon":101.81711,
+"level_msl":209.07,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2026-12-30 01:00",
+"amphoe":"สูงเนิน"
+},
+{
+"code":"TM.194 (U/S), (D/S)",
+"name":"T ขรน.มะเกลือใหม่ (U/S), (D/S)",
+"lat":14.88003,
+"lon":101.76168,
+"level_msl":218.25,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2026-12-30 01:00",
+"amphoe":"สูงเนิน"
+},
+{
+"code":"TM.200 (U/S), (D/S)",
+"name":"Tฝายยางบ้านส้ม (U/S), (D/S)",
+"lat":15.021915,
+"lon":102.280485,
+"level_msl":161.91,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2026-12-30 01:00",
+"amphoe":"เฉลิมพระเกียรติ"
+},
+{
+"code":"TM.195 (U/S), (D/S)",
+"name":"T ขรน.กันผม (U/S), (D/S)",
+"lat":15.014,
+"lon":102.23379,
+"level_msl":166.39,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2026-12-30 01:00",
+"amphoe":"เฉลิมพระเกียรติ"
 },
 {
 "code":"TM.202 (U/S), (D/S)",
@@ -471,66 +531,6 @@
 "discharge":null,
 "measured_at":"2026-12-30 01:00",
 "amphoe":"โนนสูง"
-},
-{
-"code":"TM.195 (U/S), (D/S)",
-"name":"T ขรน.กันผม (U/S), (D/S)",
-"lat":15.014,
-"lon":102.23379,
-"level_msl":166.39,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2026-12-30 01:00",
-"amphoe":"เฉลิมพระเกียรติ"
-},
-{
-"code":"TM.194 (U/S), (D/S)",
-"name":"T ขรน.มะเกลือใหม่ (U/S), (D/S)",
-"lat":14.88003,
-"lon":101.76168,
-"level_msl":218.25,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2026-12-30 01:00",
-"amphoe":"สูงเนิน"
-},
-{
-"code":"TM.1A",
-"name":"TM.1A (วัดใหม่อัมพร)",
-"lat":14.90168,
-"lon":101.81711,
-"level_msl":209.07,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2026-12-30 01:00",
-"amphoe":"สูงเนิน"
-},
-{
-"code":"TM.200 (U/S), (D/S)",
-"name":"Tฝายยางบ้านส้ม (U/S), (D/S)",
-"lat":15.021915,
-"lon":102.280485,
-"level_msl":161.91,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2026-12-30 01:00",
-"amphoe":"เฉลิมพระเกียรติ"
-},
-{
-"code":"TM.197 (D/S)",
-"name":"T ปตร.ลำสะแทด (D/S)",
-"lat":15.41585,
-"lon":102.57328,
-"level_msl":144.4,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2026-12-30 01:00",
-"amphoe":"พิมาย"
 }
 ],
 "status":{
