@@ -1,16 +1,16 @@
 {
  "status": "ok",
  "message": null,
- "updated_at": "2026-12-29T01:15:56+00:00",
+ "updated_at": "2026-12-29T02:15:54+00:00",
  "source": "ThaiWater (สสน.) waterlevel_load",
  "stations": [
   {
    "code": "ONE022",
    "name": "คลองสามบาท บ้านกุดพิมาน",
-   "level_m": 201.48,
+   "level_m": 201.47,
    "bank_m": 201.97,
-   "storage_pct": 79.73,
-   "measured_at": "2026-12-29 08:00"
+   "storage_pct": 79.32,
+   "measured_at": "2026-12-29 09:00"
   },
   {
    "code": "M.164",
@@ -18,7 +18,7 @@
    "level_m": 176.49,
    "bank_m": 177.6,
    "storage_pct": 64.76,
-   "measured_at": "2026-12-29 07:00"
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "M.184",
@@ -26,7 +26,7 @@
    "level_m": 153.03,
    "bank_m": 155.3,
    "storage_pct": 60.18,
-   "measured_at": "2026-12-29 07:00"
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "M.188A",
@@ -34,15 +34,15 @@
    "level_m": 160.77,
    "bank_m": 162.6,
    "storage_pct": 53.79,
-   "measured_at": "2026-12-29 07:00"
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "M.195",
    "name": "บ้านสำเร็จ",
-   "level_m": 154.23,
+   "level_m": 154.22,
    "bank_m": 158.1,
-   "storage_pct": 42.07,
-   "measured_at": "2026-12-29 07:00"
+   "storage_pct": 41.92,
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "M.2A",
@@ -50,39 +50,39 @@
    "level_m": 162.44,
    "bank_m": 167.7,
    "storage_pct": 40.9,
-   "measured_at": "2026-12-29 07:00"
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "MUN002",
    "name": "เฉลิมพระเกียรติ",
-   "level_m": 163.6,
+   "level_m": 163.59,
    "bank_m": 167.83,
-   "storage_pct": 39.19,
-   "measured_at": "2026-12-29 08:00"
+   "storage_pct": 39.1,
+   "measured_at": "2026-12-29 09:00"
   },
   {
    "code": "M.191",
    "name": "บ้านโคกกรวด",
-   "level_m": 192.54,
+   "level_m": 192.53,
    "bank_m": 195.3,
-   "storage_pct": 19.53,
-   "measured_at": "2026-12-29 07:00"
+   "storage_pct": 19.24,
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "M.192",
    "name": "บ้านโนนค่า",
-   "level_m": 200.5,
+   "level_m": 200.49,
    "bank_m": 203.9,
-   "storage_pct": 8.85,
-   "measured_at": "2026-12-29 07:00"
+   "storage_pct": 8.58,
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "TM.195 (U/S), (D/S)",
    "name": "T ขรน.กันผม (U/S), (D/S)",
-   "level_m": 166.32,
+   "level_m": 166.35,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 07:00"
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "TM.202 (U/S), (D/S)",
@@ -90,7 +90,7 @@
    "level_m": 152.05,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 07:00"
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "TM.201 (D/S)",
@@ -98,31 +98,7 @@
    "level_m": 150.34,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 07:00"
-  },
-  {
-   "code": "TM.1A",
-   "name": "TM.1A (วัดใหม่อัมพร)",
-   "level_m": 209.06,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-29 07:00"
-  },
-  {
-   "code": "TM.200 (U/S), (D/S)",
-   "name": "Tฝายยางบ้านส้ม (U/S), (D/S)",
-   "level_m": 161.91,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-29 07:00"
-  },
-  {
-   "code": "TM.197 (D/S)",
-   "name": "T ปตร.ลำสะแทด (D/S)",
-   "level_m": 144.4,
-   "bank_m": null,
-   "storage_pct": null,
-   "measured_at": "2026-12-29 07:00"
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "TM.203",
@@ -130,7 +106,31 @@
    "level_m": 155.61,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 07:00"
+   "measured_at": "2026-12-29 08:00"
+  },
+  {
+   "code": "TM.200 (U/S), (D/S)",
+   "name": "Tฝายยางบ้านส้ม (U/S), (D/S)",
+   "level_m": 161.91,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-29 08:00"
+  },
+  {
+   "code": "TM.1A",
+   "name": "TM.1A (วัดใหม่อัมพร)",
+   "level_m": 209.04,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-29 08:00"
+  },
+  {
+   "code": "TM.197 (D/S)",
+   "name": "T ปตร.ลำสะแทด (D/S)",
+   "level_m": 144.4,
+   "bank_m": null,
+   "storage_pct": null,
+   "measured_at": "2026-12-29 08:00"
   },
   {
    "code": "TM.194 (U/S), (D/S)",
@@ -138,7 +138,7 @@
    "level_m": 218.24,
    "bank_m": null,
    "storage_pct": null,
-   "measured_at": "2026-12-29 07:00"
+   "measured_at": "2026-12-29 08:00"
   }
  ]
 }
