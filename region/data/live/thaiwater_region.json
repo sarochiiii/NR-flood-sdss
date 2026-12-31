@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-31T18:49:47+00:00",
+"updated_at":"2026-12-31T19:16:19+00:00",
 "bbox":[
 101.71793,
 14.879299999999999,
@@ -14,7 +14,7 @@
 "lon":101.76168,
 "rain_24h":1.0,
 "rain_1h":0.0,
-"time":"2027-01-01 00:00",
+"time":"2027-01-01 01:00",
 "amphoe":"สูงเนิน",
 "agency":"ชป."
 },
@@ -201,7 +201,7 @@
 "lon":102.054758,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2027-01-01 00:00",
+"time":"2027-01-01 01:00",
 "amphoe":"เมืองนครราชสีมา",
 "agency":"ชป."
 },
@@ -212,7 +212,7 @@
 "lon":102.40242,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2027-01-01 00:00",
+"time":"2027-01-01 01:00",
 "amphoe":"จักราช",
 "agency":"ชป."
 },
@@ -223,7 +223,7 @@
 "lon":102.50055,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2027-01-01 00:00",
+"time":"2027-01-01 01:00",
 "amphoe":"พิมาย",
 "agency":"ชป."
 },
@@ -234,7 +234,7 @@
 "lon":102.50134,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2027-01-01 00:00",
+"time":"2027-01-01 01:00",
 "amphoe":"พิมาย",
 "agency":"ชป."
 },
@@ -245,7 +245,7 @@
 "lon":102.328184,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2027-01-01 00:00",
+"time":"2027-01-01 01:00",
 "amphoe":"คง",
 "agency":"ชป."
 },
@@ -256,7 +256,7 @@
 "lon":102.34881,
 "rain_24h":0.0,
 "rain_1h":0.0,
-"time":"2027-01-01 00:00",
+"time":"2027-01-01 01:00",
 "amphoe":"โนนสูง",
 "agency":"ชป."
 },
@@ -337,7 +337,7 @@
 "bank_msl":201.97,
 "storage_pct":78.48,
 "discharge":null,
-"measured_at":"2027-01-01 01:30",
+"measured_at":"2027-01-01 02:00",
 "amphoe":"ด่านขุนทด"
 },
 {
@@ -409,7 +409,7 @@
 "bank_msl":167.83,
 "storage_pct":39.13,
 "discharge":null,
-"measured_at":"2027-01-01 01:30",
+"measured_at":"2027-01-01 02:00",
 "amphoe":"เฉลิมพระเกียรติ"
 },
 {
@@ -437,27 +437,27 @@
 "amphoe":"สูงเนิน"
 },
 {
-"code":"TM.202 (U/S), (D/S)",
-"name":"Tเขื่อนพิมาย (U/S), (D/S)",
-"lat":15.22783,
-"lon":102.50134,
-"level_msl":151.92,
+"code":"TM.203",
+"name":"T หลุมข้าว",
+"lat":15.24712,
+"lon":102.34881,
+"level_msl":155.6,
 "bank_msl":null,
 "storage_pct":null,
 "discharge":null,
-"measured_at":"2027-01-01 00:00",
-"amphoe":"พิมาย"
+"measured_at":"2027-01-01 01:00",
+"amphoe":"โนนสูง"
 },
 {
-"code":"TM.197 (D/S)",
-"name":"T ปตร.ลำสะแทด (D/S)",
-"lat":15.41585,
-"lon":102.57328,
-"level_msl":144.4,
+"code":"TM.201 (D/S)",
+"name":"T ปตร.น้ำเค็ม (D/S)",
+"lat":15.20617,
+"lon":102.50055,
+"level_msl":150.36,
 "bank_msl":null,
 "storage_pct":null,
 "discharge":null,
-"measured_at":"2027-01-01 00:00",
+"measured_at":"2027-01-01 01:00",
 "amphoe":"พิมาย"
 },
 {
@@ -469,32 +469,8 @@
 "bank_msl":null,
 "storage_pct":null,
 "discharge":null,
-"measured_at":"2027-01-01 00:00",
+"measured_at":"2027-01-01 01:00",
 "amphoe":"เฉลิมพระเกียรติ"
-},
-{
-"code":"TM.201 (D/S)",
-"name":"T ปตร.น้ำเค็ม (D/S)",
-"lat":15.20617,
-"lon":102.50055,
-"level_msl":150.36,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2027-01-01 00:00",
-"amphoe":"พิมาย"
-},
-{
-"code":"TM.203",
-"name":"T หลุมข้าว",
-"lat":15.24712,
-"lon":102.34881,
-"level_msl":155.6,
-"bank_msl":null,
-"storage_pct":null,
-"discharge":null,
-"measured_at":"2027-01-01 00:00",
-"amphoe":"โนนสูง"
 },
 {
 "code":"TM.194 (U/S), (D/S)",
@@ -505,7 +481,7 @@
 "bank_msl":null,
 "storage_pct":null,
 "discharge":null,
-"measured_at":"2027-01-01 00:00",
+"measured_at":"2027-01-01 01:00",
 "amphoe":"สูงเนิน"
 },
 {
@@ -517,7 +493,7 @@
 "bank_msl":null,
 "storage_pct":null,
 "discharge":null,
-"measured_at":"2027-01-01 00:00",
+"measured_at":"2027-01-01 01:00",
 "amphoe":"สูงเนิน"
 },
 {
@@ -529,8 +505,32 @@
 "bank_msl":null,
 "storage_pct":null,
 "discharge":null,
-"measured_at":"2027-01-01 00:00",
+"measured_at":"2027-01-01 01:00",
 "amphoe":"เฉลิมพระเกียรติ"
+},
+{
+"code":"TM.197 (D/S)",
+"name":"T ปตร.ลำสะแทด (D/S)",
+"lat":15.41585,
+"lon":102.57328,
+"level_msl":144.4,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2027-01-01 01:00",
+"amphoe":"พิมาย"
+},
+{
+"code":"TM.202 (U/S), (D/S)",
+"name":"Tเขื่อนพิมาย (U/S), (D/S)",
+"lat":15.22783,
+"lon":102.50134,
+"level_msl":151.91,
+"bank_msl":null,
+"storage_pct":null,
+"discharge":null,
+"measured_at":"2027-01-01 01:00",
+"amphoe":"พิมาย"
 }
 ],
 "status":{
