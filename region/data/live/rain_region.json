@@ -1,7 +1,6 @@
 {
- "status": "error",
- "message": "HTTP Error 429: Too Many Requests",
- "updated_at": "2027-01-01T17:16:03+00:00",
+ "status": "ok",
+ "updated_at": "2027-01-01T18:16:07+00:00",
  "source": "Open-Meteo Forecast API",
  "tambon": [
   {
